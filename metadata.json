@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Custom"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Zeigt CPU- und GPU-Auslastung sowie Temperaturen an",
+        "Icon": "utilities-system-monitor",
+        "Id": "org.custom.sysmon",
+        "Name": "Kompakter CPU & GPU Monitor",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
