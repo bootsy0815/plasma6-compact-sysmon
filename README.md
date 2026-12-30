@@ -1,5 +1,8 @@
 # Kompaktes CPU & GPU Systemmonitor-Widget (KDE Plasma 6)
 
+![Vorschau](Bildschirmfoto_20261230_201936.png)
+
+
 Ein schlankes, frei skalierbares Systemmonitor-Plasmoid für **KDE Plasma 6**.
 
 ## Features
